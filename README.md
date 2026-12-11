@@ -112,19 +112,19 @@ The repository includes example plots for five dates. These illustrate the avail
 
 ### Integrated daily views
 
-| 2021-07-07 | 2021-08-15 |
+| 2021-10-29 | 2021-10-15 |
 |---|---|
-| ![Integrated ABL analysis for 2021-07-07](results/2021-07-07/2021-07-07_integrated_daily_7panels.png) | ![Integrated ABL analysis for 2021-08-15](results/2021-08-15/2021-08-15_integrated_daily_7panels.png) |
-
-| 2021-10-29 | 2021-11-05 |
-|---|---|
-| ![Integrated ABL analysis for 2021-10-29](results/2021-10-29/2021-10-29_integrated_daily_7panels.png) | ![Integrated ABL analysis for 2021-11-05](results/2021-11-05/2021-11-05_integrated_daily_7panels.png) |
+|(<img width="2823" height="4223" alt="2021-10-29_integrated_daily_7panels" src="https://github.com/user-attachments/assets/fadf27ea-833a-4703-9103-a821fcae100a" />
+)(<img width="2823" height="4223" alt="2021-10-31_integrated_daily_7panels" src="https://github.com/user-attachments/assets/d61b9da5-ddd9-42e7-9058-3d299d250e9c" />
+) |
 
 ### WCT H3 retrieval examples
 
-| 2021-07-07 | 2024-12-29 |
+| 2021-10-29 | 2021-10-31 |
 |---|---|
-| ![WCT H3 retrieval 2021-07-07](results/2021-07-07/Kolkata_CL51_20210707_IST_WCT_H3_Despiked.png) | ![WCT H3 retrieval 2024-12-29](results/2024-12-29/Kolkata_CL51_20241229_IST_WCT_H3_Despiked.png) |
+| (<img width="2326" height="1637" alt="Kolkata_CL51_20211029_IST_WCT_H3_Despiked" src="https://github.com/user-attachments/assets/081a63fc-467a-4f24-a013-3ba505205f52" />
+) | (<img width="2326" height="1637" alt="Kolkata_CL51_20211031_IST_WCT_H3_Despiked" src="https://github.com/user-attachments/assets/9608be36-3e1c-4455-9d12-05c0e46de86a" />
+) |
 
 ## Repository structure
 
