@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+netCDF4
+openpyxl
+scipy
+pyarrow
+h5py
+python-dateutil
