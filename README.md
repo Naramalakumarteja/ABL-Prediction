@@ -259,8 +259,8 @@ The `PROJECT_METHODOLOGY.md` also reports Random Forest experiments. The exact f
 | Name | Department |
 |---|---|
 | **Naramala Kumar Teja** | Artificial Intelligence & Data Science |
-| **Gedipudi Darshani** | Artificial Intelligence & Data Science |
-| **Yenuganti Prathyusha** | Computer Science & Engineering |
+| **Ashwin Akash** | Artificial Intelligence & Data Science |
+| **SriRam B** | Computer Science & Engineering |
 
 **Mentors:** Kolli Amos Daniel · Yashini · Kiruthika SS  
 **Institution:** Saveetha Engineering College, Chennai, India
